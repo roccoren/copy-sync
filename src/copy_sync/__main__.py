@@ -11,10 +11,7 @@ import threading
 import time
 
 from copy_sync import __version__
-from copy_sync.clipboard.base import ClipboardContent
 from copy_sync.config import Config
-from copy_sync.models import ClipboardMessage, ContentType
-from copy_sync.queue import create_queue_manager
 
 
 def _cmd_init(args: argparse.Namespace) -> int:
@@ -69,6 +66,8 @@ def _cmd_start(args: argparse.Namespace) -> int:
     logger = logging.getLogger("copy_sync")
 
     from copy_sync.clipboard import get_clipboard_backend
+    from copy_sync.clipboard.base import ClipboardContent
+    from copy_sync.models import ClipboardMessage, ContentType
     from copy_sync.monitor import ClipboardMonitor
     from copy_sync.writer import ClipboardWriter
     from copy_sync.queue import create_queue_manager
