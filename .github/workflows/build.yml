@@ -35,7 +35,7 @@ jobs:
             pyinstaller_name: copy-sync
             suffix: .exe
             extra_deps: ".[windows]"
-          - os: macos-13
+          - os: macos-14
             artifact_name: copy-sync-macos-amd64
             pyinstaller_name: copy-sync
             suffix: ""
